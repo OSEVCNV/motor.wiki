@@ -1,6 +1,6 @@
 This is the most versatile component of the project. 
 
-It will need to replace the internal combustion engine, transmission box and break of a wheel its applied. It makes at least engine, transmission, clutch, gas tank, exhaust and ignition system useless compared to regular 
+It will need to replace the [internal combustion engine ICE](https://en.wikipedia.org/wiki/Internal_combustion_engine), transmission box and break of a wheel its applied. It makes at least engine, transmission, clutch, gas tank, exhaust and ignition system useless compared to regular ICE-car.
 
 It will also need to have high torque in order to accelerate vehicle to (at least) speed of 140km/h and regenerative braking to stop it effectively. If the regenerative braking is not strong enough, In-Wheel motors can be installed to rear wheels and front wheels continue to use disk brakes. Front wheel installation is still the most optimal solution.
 
@@ -18,7 +18,7 @@ Are these requirements realistic? Yes. There are already multiple players on the
 
 ## How can you help?
 
-You can contribute calculations, draw 3d-drawings, improve the idea forward or find answers to some of the open questions below.
+You can contribute calculations, draw (3d-)drawings, improve the idea forward or find answers to some of the open questions below.
 
 ### Coils (Stator)
 
@@ -32,7 +32,7 @@ You can contribute calculations, draw 3d-drawings, improve the idea forward or f
 
 ### Permanent magnets (Rotor)
 
-- How many units? 24?
+- How many units? [24](https://electrek.co/2019/10/18/rmk-e2-hubless-electric-motorcycle-eicma/)? [48](https://www.frankedirectdrive.com/en/)?
 - Optimal [Halbach array](https://en.wikipedia.org/wiki/Halbach_array) arrangement?
 - Dimensions?
 - Glued directly to a rim or to outer cylinder?
